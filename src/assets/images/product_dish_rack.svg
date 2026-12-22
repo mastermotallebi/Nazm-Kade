@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F6F4F0"/>
+  <ellipse cx="300" cy="488" rx="212" ry="22" fill="#E3DDD2" opacity="0.75"/>
+  <!-- Drainage spout -->
+  <path d="M104 422 L70 434 L70 448 L112 440 Z" fill="#C9A26B"/>
+  <!-- Drain tray base -->
+  <rect x="100" y="406" width="400" height="44" rx="14" fill="#232220"/>
+  <rect x="114" y="416" width="372" height="12" rx="6" fill="#3A3834"/>
+  <!-- Metal drying frame -->
+  <rect x="112" y="274" width="376" height="134" rx="16" stroke="#2D2C29" stroke-width="10"/>
+  <!-- Vertical wire bars -->
+  <g stroke="#4A4842" stroke-width="5" stroke-linecap="round">
+    <line x1="154" y1="286" x2="154" y2="398"/>
+    <line x1="194" y1="286" x2="194" y2="398"/>
+    <line x1="234" y1="286" x2="234" y2="398"/>
+    <line x1="274" y1="286" x2="274" y2="398"/>
+    <line x1="314" y1="286" x2="314" y2="398"/>
+    <line x1="354" y1="286" x2="354" y2="398"/>
+  </g>
+  <!-- Ceramic plates standing neatly -->
+  <ellipse cx="186" cy="248" rx="52" ry="96" transform="rotate(-10 186 248)" fill="#FAF8F4" stroke="#D5CFC5" stroke-width="4"/>
+  <ellipse cx="222" cy="250" rx="52" ry="96" transform="rotate(-10 222 250)" fill="#F3EFE8" stroke="#D5CFC5" stroke-width="4"/>
+  <ellipse cx="258" cy="252" rx="52" ry="96" transform="rotate(-10 258 252)" fill="#FAF8F4" stroke="#D5CFC5" stroke-width="4"/>
+  <!-- Warm wood side handles -->
+  <rect x="98" y="264" width="32" height="16" rx="8" fill="#C9A26B"/>
+  <rect x="470" y="264" width="32" height="16" rx="8" fill="#C9A26B"/>
+  <!-- Attached utensil holder cup -->
+  <rect x="382" y="286" width="84" height="114" rx="14" fill="#E8E2D8" stroke="#BFB6A7" stroke-width="3"/>
+  <line x1="406" y1="208" x2="406" y2="288" stroke="#8C857A" stroke-width="8" stroke-linecap="round"/>
+  <line x1="440" y1="222" x2="440" y2="288" stroke="#B78C50" stroke-width="8" stroke-linecap="round"/>
+</svg>

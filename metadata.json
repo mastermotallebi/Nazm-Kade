@@ -1,0 +1,8 @@
+{
+  "name": "نظم‌کده",
+  "description": "پیش‌نمایش فروشگاه اینترنتی نظم‌کده— واردات مستقیم و فروش آنلاین محصولات خاص و کاربردی از چین",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
